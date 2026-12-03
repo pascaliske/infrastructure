@@ -8,7 +8,7 @@ spec:
   chart:
     spec:
       chart: tailscale-operator
-      version: '1.104.7'
+      version: '1.106.3'
       reconcileStrategy: ChartVersion
       sourceRef:
         kind: HelmRepository
@@ -27,5 +27,5 @@ spec:
     operatorConfig:
       image:
         repository: ghcr.io/tailscale/k8s-operator
-        tag: 'v1.104.7'
+        tag: 'v1.106.3'
   interval: 10m0s
