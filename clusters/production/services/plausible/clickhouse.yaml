@@ -9,7 +9,7 @@ spec:
   containerTemplate:
     image:
       repository: clickhouse/clickhouse-keeper
-      tag: 26.11.10.7-alpine
+      tag: 26.11.12.3-alpine
   podTemplate:
     affinity:
       podAntiAffinity:
