@@ -56,24 +56,6 @@ spec:
 apiVersion: source.toolkit.fluxcd.io/v1
 kind: OCIRepository
 metadata:
-  name: fritzbox-exporter
-  namespace: flux-system
-spec:
-  url: oci://ghcr.io/pascaliske/helm-charts/fritzbox-exporter
-  interval: 10m0s
-  ref:
-    tag: '3.0.0'
-  layerSelector:
-    mediaType: 'application/vnd.cncf.helm.chart.content.v1.tar+gzip'
-  # verify:
-  #   provider: cosign
-  #   matchOIDCIdentity:
-  #     - issuer: '^https://token.actions.githubusercontent.com$'
-  #       subject: '^https://github.com/pascaliske/helm-charts.*$'
----
-apiVersion: source.toolkit.fluxcd.io/v1
-kind: OCIRepository
-metadata:
   name: gitlab
   namespace: flux-system
 spec:

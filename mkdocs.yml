@@ -71,7 +71,6 @@ nav:
           - monitoring:
               - Overview: cluster/core/monitoring/index.md
               - cloudflare-exporter: cluster/core/monitoring/cloudflare-exporter/index.md
-              - fritzbox-exporter: cluster/core/monitoring/fritzbox-exporter/index.md
               - kube-prometheus-stack: cluster/core/monitoring/kube-prometheus-stack/index.md
               - loki: cluster/core/monitoring/loki/index.md
               - magicmirror: cluster/core/monitoring/magicmirror/index.md

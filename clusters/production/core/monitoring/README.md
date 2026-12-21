@@ -6,7 +6,6 @@ This `Namespace` groups together all monitoring related resources. [`kube-promet
 
 The following resources belong to this `Namespace` and are deployed in alphabetical order:
 
-- [`fritzbox-exporter`](/cluster/services/monitoring/fritzbox-exporter/)
 - [`kube-prometheus-stack`](/cluster/services/monitoring/kube-prometheus-stack/)
 - [`loki`](/cluster/services/monitoring/loki/)
 - [`magicmirror`](/cluster/services/monitoring/magicmirror/)

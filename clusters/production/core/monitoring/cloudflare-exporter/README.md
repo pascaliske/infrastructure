@@ -6,9 +6,9 @@ This exporter extracts analytics data from Cloudflare and provides that as Prome
 
 ## Created Resources
 
-| Kind                              | Name                |
-| --------------------------------- | ------------------- |
-| [`HelmRelease`][ref-helm-release] | `fritzbox-exporter` |
+| Kind                              | Name                  |
+| --------------------------------- | --------------------- |
+| [`HelmRelease`][ref-helm-release] | `cloudflare-exporter` |
 
 [ref-helm-release]: https://fluxcd.io/docs/components/helm/helmreleases/
 

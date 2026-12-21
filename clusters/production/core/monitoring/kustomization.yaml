@@ -6,7 +6,6 @@ resources:
   - silences.yaml
   - kube-prometheus-stack
   - cloudflare-exporter
-  - fritzbox-exporter
   - loki
   - magicmirror
   - minio
