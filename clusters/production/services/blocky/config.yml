@@ -35,15 +35,8 @@ customDNS:
     ilum.iske.cloud: ${IP_ILUM}
     zigbeeproxy.iske.cloud: ${IP_ZIGBEEPROXY}
 
-    # simplified unifi layer 2 device adoption
-    unifi: ${IP_UNIFI_CONTROLLER}
-
-conditional:
-  mapping:
-    fritz.box: ${IP_ROUTER}
-
 clientLookup:
-  upstream: ${IP_ROUTER}
+  upstream: ${IP_GATEWAY}
   singleNameOrder:
     - 2
     - 1

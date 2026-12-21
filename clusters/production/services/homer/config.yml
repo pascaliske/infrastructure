@@ -182,15 +182,10 @@ services:
   - name: Network
     icon: fas fa-network-wired
     items:
-      - name: UniFi Controller
-        subtitle: Network management controller
+      - name: UniFi
+        subtitle: Network Management
         logo: https://raw.githubusercontent.com/pascaliske/infrastructure/main/clusters/production/services/homer/files/logos/unifi.png
-        url: https://unifi.${DOMAIN_INTERNAL}
-        <<: *network
-      - name: FRITZ!Box
-        subtitle: Gateway & Firewall
-        logo: https://raw.githubusercontent.com/pascaliske/infrastructure/main/clusters/production/services/homer/files/logos/fritzbox.png
-        url: http://${IP_ROUTER}
+        url: https://unifi.ui.com
         <<: *network
       - name: Synology DS920+
         subtitle: Network Attached Storage
@@ -201,11 +196,6 @@ services:
         subtitle: VoIP phone management
         logo: https://raw.githubusercontent.com/pascaliske/infrastructure/main/clusters/production/services/homer/files/logos/gigaset-go.png
         url: http://10.0.2.30
-        <<: *network
-      - name: Gigaset C430A GO
-        subtitle: VoIP phone management
-        logo: https://raw.githubusercontent.com/pascaliske/infrastructure/main/clusters/production/services/homer/files/logos/gigaset-go.png
-        url: http://10.0.2.31
         <<: *network
       - name: EPSON ET-2750
         subtitle: Printer
