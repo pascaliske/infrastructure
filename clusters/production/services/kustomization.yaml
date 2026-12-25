@@ -16,6 +16,5 @@ resources:
   - paperless
   - plausible
   - unbound
-  - unifi
   - vaultwarden
   - vikunja

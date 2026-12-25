@@ -126,7 +126,6 @@ spec:
           # internal
           - policy: bypass
             domain:
-              - unifi.${DOMAIN_INTERNAL}
               - pass.${DOMAIN_INTERNAL}
           - policy: bypass
             domain: status.${DOMAIN_INTERNAL}

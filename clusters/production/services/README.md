@@ -17,6 +17,5 @@ The following services are deployed by this section:
 - [`paperless`](/cluster/services/paperless/)
 - [`plausible`](/cluster/services/plausible/)
 - [`unbound`](/cluster/services/unbound/)
-- [`unifi`](/cluster/services/unifi/)
 - [`vaultwarden`](/cluster/services/vaultwarden/)
 - [`vikunja`](/cluster/services/vikunja/)

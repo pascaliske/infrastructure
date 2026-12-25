@@ -102,7 +102,6 @@ nav:
           - paperless: cluster/services/paperless/index.md
           - plausible: cluster/services/plausible/index.md
           - unbound: cluster/services/unbound/index.md
-          - unifi: cluster/services/unifi/index.md
           - vaultwarden: cluster/services/vaultwarden/index.md
           - vikunja: cluster/services/vikunja/index.md
 
