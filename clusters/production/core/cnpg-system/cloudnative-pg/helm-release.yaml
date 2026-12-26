@@ -12,5 +12,5 @@ spec:
   values:
     image:
       repository: ghcr.io/cloudnative-pg/cloudnative-pg
-      tag: '1.30.2'
+      tag: '1.31.0'
   interval: 10m0s
