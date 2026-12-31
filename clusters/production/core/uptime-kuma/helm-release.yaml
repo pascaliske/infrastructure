@@ -12,7 +12,7 @@ spec:
   values:
     image:
       repository: louislam/uptime-kuma
-      tag: '2.5.13'
+      tag: '2.5.14'
     serviceMonitor:
       enabled: true
     ingressRoute:
